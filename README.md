@@ -1,4 +1,3 @@
-![npm version](https://img.shields.io/npm/v/robrun-vanish-cheat) ![License](https://img.shields.io/badge/license-MIT-blue)
 
 # ROBRUN Vanish CHEAT
 
