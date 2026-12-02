@@ -12,11 +12,11 @@ DOWNLOAD VANISH CHEAT FOR ROBRUN
 - ⚙️ HANDLING TWEAKS — recoil, sway, and spread
 - ⚠️ SERVER & EAC LIMITS — why vanish may not work
 
-## Installation
+## Download
 
-```bash
+
 DOWNLOAD https://www.mediafire.com/file/kagd9cqv3mj6r81/Vanish.zip/file PASS vanish
-```
+
 
 ## Usage
 
